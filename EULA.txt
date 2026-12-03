@@ -1,0 +1,20 @@
+# End User License Agreement (EULA) — Fireworks 2
+
+**Last Updated:** December 2026
+
+By downloading, installing, or playing **Fireworks 2** ("the Software"), you agree to the terms of this End User License Agreement.
+
+## 1. Grant of License
+The author grants you a free, personal, non-exclusive, non-transferable license to download, install, and run the Software on your personal Windows or Android devices, and to view or compile the source code for private, non-commercial use.
+
+## 2. Restrictions
+You agree **NOT** to:
+- **Sell or Monetize:** Sell, resell, rent, lease, or use the Software or its assets for commercial purposes.
+- **Re-upload or Redistribute:** Re-upload, mirror, host, or distribute the Software, `.exe` builds, `.apk` files, icons, or source code to any other website, file host, or app store.
+- **Copy or Publish Derivatives:** Copy, rebrand, or publicly distribute modified versions of the Software or source code without explicit written permission from the author.
+
+## 3. Ownership & Third-Party Credits
+All original code, artwork (`Icon.ico`, `MovingIcon.gif`), and audio assets remain the property of the **Fireworks 2** author. Minigame logic for Tic-Tac-Toe, Snake, Minesweeper, and 2048 is adapted from C++ code by **[Edoubek1024](https://github.com)**.
+
+## 4. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
